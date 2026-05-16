@@ -1,0 +1,77 @@
+div.dialogue
+{
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight:1000;
+    background:black;
+    color:white;
+    border:2px solid white;
+    padding:10px;
+}
+
+:root
+{
+background-color:#2b1a16;
+}
+#red {
+color:red;
+} 
+#yellow {
+color:yellow; 
+} 
+#pink {
+color:pink; 
+} 
+#blue {
+color:blue;
+} 
+#green {
+color:green; 
+}
+#purple {
+color:purple; 
+} 
+#orange {
+color:orange; 
+} 
+#vermillion {
+color:vermillion; 
+}
+#dark {
+color:rgb(31, 31, 31);
+}
+#light {
+    color:white; 
+}
+#original {
+background-image: linear-gradient(white, yellow);color: transparent;background-clip: text;
+}
+#seaweed {
+color:#51ceac; 
+}
+#free {
+background-image: linear-gradient(#d3b05a, #c56370);
+color: transparent;
+background-clip: text;
+}
+#gaster {
+color:green; 
+}
+#d13931 {
+color:#d13931;
+}
+#buble {
+color:blue; 
+} 
+#guitar {
+-webkit-text-stroke: 1px white;
+color:black; 
+}
+#genocides {
+color:red;
+text-shadow: 0px 0px 25px red,0px 0px 25px red,0px 0px 25px red,0px 0px 25px red,0px 0px 25px red,0px 0px 25px red,0px 0px 25px red,0px 0px 25px red,0px 0px 25px red,0px 0px 25px red,0px 0px 25px red,0px 0px 25px red;}
+#flower {
+color:#e6a53f; 
+}
+#vessel {
+color:gray 
+}
