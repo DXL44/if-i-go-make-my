@@ -4,8 +4,11 @@ div.dialogue
     font-weight:1000;
     background:black;
     color:white;
-    border:2px solid white;
-    padding:10px;
+    border:4px solid white;
+    padding:15px;
+    margin:8px;
+    max-width:800px;
+    justify-self:center;
 }
 
 :root
@@ -34,7 +37,7 @@ color:purple;
 color:orange; 
 } 
 #vermillion {
-color:vermillion; 
+color:#dd3c17; 
 }
 #dark {
 color:rgb(31, 31, 31);
